@@ -1,13 +1,101 @@
 {
-  "updated_at": "2026-12-06T19:14:23.343735+00:00",
+  "updated_at": "2026-12-07T01:51:24.947490+00:00",
   "items": [
+    {
+      "title": "The Strategy playbook looks different in 2026",
+      "description": "The treasury company now holds 673,783 BTC, but flow is more likely to be episodic in this year’s financial climate",
+      "url": "https://blockworks.com/news/strategy-playbook-2026",
+      "published": "2026-12-07T01:51:24.432323+00:00",
+      "source": "Blockworks",
+      "score": 28.7,
+      "published_fa": "2026/12/07 01:51",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "ETFs flash a bid, HumidiFi tokenizes",
+      "description": "BTC leads a broad crypto bid as ETFs post their strongest inflow in weeks",
+      "url": "https://blockworks.com/news/etfs-flash-humidifi-tokenizes",
+      "published": "2026-12-07T01:51:24.432793+00:00",
+      "source": "Blockworks",
+      "score": 28.7,
+      "published_fa": "2026/12/07 01:51",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+      "description": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.",
+      "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+      "published": "2026-12-06T22:39:01+00:00",
+      "source": "The Block",
+      "score": 28.67,
+      "published_fa": "2026/12/06 22:39",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Yield Basis is making native BTC yield a reality",
+      "description": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
+      "url": "https://blockworks.com/news/yield-basis-native-btc-yield",
+      "published": "2026-12-07T01:51:24.432443+00:00",
+      "source": "Blockworks",
+      "score": 27.2,
+      "published_fa": "2026/12/07 01:51",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Satoshi-Era Bitcoin Whale Moves 14,050 BTC Worth Nearly $648 Million",
+      "description": "Bitcoin’s historic awakening of dormant mining fortunes expanded Sunday, Dec. 6, with 281 block rewards from 2009 and 2010 accounting for 14,050 BTC worth $647.8 million moved since Dec. 3, as connections to a six-year-old cryptographic repudiation of Craig Wright continue to multiply. Editor’s note: This analysis reflects blockchain records captured between block heights 978,573 […]",
+      "url": "https://news.bitcoin.com/featured/satoshi-era-bitcoin-whale-moves-14050-btc-worth-nearly-648-million/",
+      "published": "2026-12-06T22:30:46+00:00",
+      "source": "Bitcoin.com",
+      "score": 26.92,
+      "published_fa": "2026/12/06 22:30",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
+      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
+      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
+      "published": "2026-12-07T01:51:24.432384+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/07 01:51",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "BTC is up and L1s are down as flows turn messy again",
+      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
+      "url": "https://blockworks.com/news/flows-turn-messy-again",
+      "published": "2026-12-07T01:51:24.432729+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/07 01:51",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "The productivity bull case for almost everything",
+      "description": "And the bear case for bitcoin",
+      "url": "https://blockworks.com/news/productivity-bull-case",
+      "published": "2026-12-07T01:51:24.432840+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/07 01:51",
+      "bias": "neutral",
+      "kind": "news"
+    },
     {
       "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
       "description": "Bitcoin Magazine ‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears The \"Rich Dad Poor Dad\" author said he sold all his crypto after being told AI could hack it, weeks after saying he was waiting to buy more bitcoin. This post ‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
       "url": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
       "published": "2026-12-06T18:00:00+00:00",
       "source": "Bitcoin Magazine",
-      "score": 30.84,
+      "score": 23.56,
       "published_fa": "2026/12/06 18:00",
       "bias": "neutral",
       "kind": "news"
@@ -18,96 +106,8 @@
       "url": "https://news.bitcoin.com/crypto-news/saylor-signals-another-bitcoin-buy-and-clarifies-coin-freeze-stance/",
       "published": "2026-12-06T19:00:08+00:00",
       "source": "Bitcoin.com",
-      "score": 30.34,
+      "score": 23.06,
       "published_fa": "2026/12/06 19:00",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "The Strategy playbook looks different in 2026",
-      "description": "The treasury company now holds 673,783 BTC, but flow is more likely to be episodic in this year’s financial climate",
-      "url": "https://blockworks.com/news/strategy-playbook-2026",
-      "published": "2026-12-06T19:14:22.641342+00:00",
-      "source": "Blockworks",
-      "score": 28.7,
-      "published_fa": "2026/12/06 19:14",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "ETFs flash a bid, HumidiFi tokenizes",
-      "description": "BTC leads a broad crypto bid as ETFs post their strongest inflow in weeks",
-      "url": "https://blockworks.com/news/etfs-flash-humidifi-tokenizes",
-      "published": "2026-12-06T19:14:22.642139+00:00",
-      "source": "Blockworks",
-      "score": 28.7,
-      "published_fa": "2026/12/06 19:14",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Yield Basis is making native BTC yield a reality",
-      "description": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
-      "url": "https://blockworks.com/news/yield-basis-native-btc-yield",
-      "published": "2026-12-06T19:14:22.641540+00:00",
-      "source": "Blockworks",
-      "score": 27.2,
-      "published_fa": "2026/12/06 19:14",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Bitcoin Quantum Defense Takes Shape as Major Miners Confirm Test Transfers",
-      "description": "Espresso Systems has demonstrated experimental quantum-resistant bitcoin transactions on mainnet without modifying Bitcoin’s consensus rules, reporting that a cryptographic puzzle required to authorize one type of protected transaction took just 17 seconds to solve using an ordinary Apple laptop. Espresso Tests Quantum-Resistant Bitcoin Transactions on Mainnet As claims and concerns surrounding artificial intelligence (AI) and […]",
-      "url": "https://news.bitcoin.com/technology/bitcoin-quantum-defense-takes-shape-as-major-miners-confirm-test-transfers/",
-      "published": "2026-12-06T15:30:13+00:00",
-      "source": "Bitcoin.com",
-      "score": 26.49,
-      "published_fa": "2026/12/06 15:30",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
-      "description": "Bitcoin Magazine Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 The bitcoin price held above $46,000 Sunday morning, about 13% above Saturday's low near $40,880, after a short squeeze pushed it near $47,250 and quantum panic cooled. This post Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
-      "published": "2026-12-06T16:09:43+00:00",
-      "source": "Bitcoin Magazine",
-      "score": 25.81,
-      "published_fa": "2026/12/06 16:09",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
-      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
-      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
-      "published": "2026-12-06T19:14:22.641441+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/06 19:14",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "BTC is up and L1s are down as flows turn messy again",
-      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
-      "url": "https://blockworks.com/news/flows-turn-messy-again",
-      "published": "2026-12-06T19:14:22.642032+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/06 19:14",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "The productivity bull case for almost everything",
-      "description": "And the bear case for bitcoin",
-      "url": "https://blockworks.com/news/productivity-bull-case",
-      "published": "2026-12-06T19:14:22.642214+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/06 19:14",
       "bias": "neutral",
       "kind": "news"
     }
