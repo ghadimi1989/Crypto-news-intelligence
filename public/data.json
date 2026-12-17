@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-16T23:58:16.479446+00:00",
+  "updated_at": "2026-12-17T05:41:18.161992+00:00",
   "items": [
     {
       "title": "The Strategy playbook looks different in 2026",
       "description": "The treasury company now holds 673,783 BTC, but flow is more likely to be episodic in this year’s financial climate",
       "url": "https://blockworks.com/news/strategy-playbook-2026",
-      "published": "2026-12-16T23:58:15.760112+00:00",
+      "published": "2026-12-17T05:41:17.769627+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2026/12/16 23:58",
+      "published_fa": "2026/12/17 05:41",
       "bias": "neutral",
       "kind": "news"
     },
@@ -16,10 +16,76 @@
       "title": "ETFs flash a bid, HumidiFi tokenizes",
       "description": "BTC leads a broad crypto bid as ETFs post their strongest inflow in weeks",
       "url": "https://blockworks.com/news/etfs-flash-humidifi-tokenizes",
-      "published": "2026-12-16T23:58:15.760359+00:00",
+      "published": "2026-12-17T05:41:17.770250+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2026/12/16 23:58",
+      "published_fa": "2026/12/17 05:41",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+      "description": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more.",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+      "published": "2026-12-17T04:35:00+00:00",
+      "source": "The Block",
+      "score": 27.98,
+      "published_fa": "2026/12/17 04:35",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Yield Basis is making native BTC yield a reality",
+      "description": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
+      "url": "https://blockworks.com/news/yield-basis-native-btc-yield",
+      "published": "2026-12-17T05:41:17.769803+00:00",
+      "source": "Blockworks",
+      "score": 27.2,
+      "published_fa": "2026/12/17 05:41",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
+      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
+      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
+      "published": "2026-12-17T05:41:17.769702+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/17 05:41",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "BTC is up and L1s are down as flows turn messy again",
+      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
+      "url": "https://blockworks.com/news/flows-turn-messy-again",
+      "published": "2026-12-17T05:41:17.770157+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/17 05:41",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "The productivity bull case for almost everything",
+      "description": "And the bear case for bitcoin",
+      "url": "https://blockworks.com/news/productivity-bull-case",
+      "published": "2026-12-17T05:41:17.770315+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/17 05:41",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Bitcoin Could Crash to $25K Within Weeks, Peter Schiff Warns of ‘Real Risk’",
+      "description": "The December sell-off has divided bitcoin forecasters. Longtime bitcoin critic Peter Schiff warns of another crash before year-end, while research firms see paths to a 2027 recovery ranging from a gradual rebound to a new record.",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-could-crash-to-25k-within-weeks-peter-schiff-warns-of-real-risk/",
+      "published": "2026-12-17T02:30:00+00:00",
+      "source": "Bitcoin.com",
+      "score": 23.59,
+      "published_fa": "2026/12/17 02:30",
       "bias": "neutral",
       "kind": "news"
     },
@@ -29,19 +95,8 @@
       "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "2026-12-16T21:44:46+00:00",
       "source": "Cointelegraph",
-      "score": 27.75,
+      "score": 21.46,
       "published_fa": "2026/12/16 21:44",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Yield Basis is making native BTC yield a reality",
-      "description": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
-      "url": "https://blockworks.com/news/yield-basis-native-btc-yield",
-      "published": "2026-12-16T23:58:15.760178+00:00",
-      "source": "Blockworks",
-      "score": 27.2,
-      "published_fa": "2026/12/16 23:58",
       "bias": "neutral",
       "kind": "news"
     },
@@ -51,63 +106,8 @@
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "2026-12-16T22:18:37+00:00",
       "source": "Cointelegraph",
-      "score": 26.87,
+      "score": 20.58,
       "published_fa": "2026/12/16 22:18",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
-      "description": "▶ Bitcoin Magazine Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade Galaxy Digital head of firmwide research Alex Thorn says people will be shocked at how fast Bitcoin's post-quantum upgrade arrives. This post Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade first appeared on Bitcoin Magazine and is written by Patrick Green .",
-      "url": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
-      "published": "2026-12-16T21:30:12+00:00",
-      "source": "Bitcoin Magazine",
-      "score": 26.49,
-      "published_fa": "2026/12/16 21:30",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
-      "description": "▶ Bitcoin Magazine Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside” Commodity Discovery Fund founder Willem Middelkoop sees Bitcoin bottoming near $35,000 before a potential surge into hard assets. This post Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside” first appeared on Bitcoin Magazine and is written by Patrick Green .",
-      "url": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
-      "published": "2026-12-16T21:00:20+00:00",
-      "source": "Bitcoin Magazine",
-      "score": 25.94,
-      "published_fa": "2026/12/16 21:00",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave",
-      "description": "Bitcoin Magazine Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave Hackers using AI-powered tools targeted the Justice Department’s emergency alert system for employees as part of a wave of attacks on government servers, and the department said it is assessing the impact of the Microsoft flaw the hackers exploited. This post Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-      "url": "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system",
-      "published": "2026-12-16T20:03:36+00:00",
-      "source": "Bitcoin Magazine",
-      "score": 25.9,
-      "published_fa": "2026/12/16 20:03",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
-      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
-      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
-      "published": "2026-12-16T23:58:15.760147+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/16 23:58",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "BTC is up and L1s are down as flows turn messy again",
-      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
-      "url": "https://blockworks.com/news/flows-turn-messy-again",
-      "published": "2026-12-16T23:58:15.760324+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/16 23:58",
       "bias": "neutral",
       "kind": "news"
     }
