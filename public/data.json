@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-19T20:13:22.471892+00:00",
+  "updated_at": "2026-12-19T23:50:35.850764+00:00",
   "items": [
     {
       "title": "The Strategy playbook looks different in 2026",
       "description": "The treasury company now holds 673,783 BTC, but flow is more likely to be episodic in this year’s financial climate",
       "url": "https://blockworks.com/news/strategy-playbook-2026",
-      "published": "2026-12-19T20:13:22.066824+00:00",
+      "published": "2026-12-19T23:50:35.401864+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2026/12/19 20:13",
+      "published_fa": "2026/12/19 23:50",
       "bias": "neutral",
       "kind": "news"
     },
@@ -16,10 +16,65 @@
       "title": "ETFs flash a bid, HumidiFi tokenizes",
       "description": "BTC leads a broad crypto bid as ETFs post their strongest inflow in weeks",
       "url": "https://blockworks.com/news/etfs-flash-humidifi-tokenizes",
-      "published": "2026-12-19T20:13:22.067309+00:00",
+      "published": "2026-12-19T23:50:35.402215+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2026/12/19 20:13",
+      "published_fa": "2026/12/19 23:50",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Yield Basis is making native BTC yield a reality",
+      "description": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
+      "url": "https://blockworks.com/news/yield-basis-native-btc-yield",
+      "published": "2026-12-19T23:50:35.401953+00:00",
+      "source": "Blockworks",
+      "score": 27.2,
+      "published_fa": "2026/12/19 23:50",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
+      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
+      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
+      "published": "2026-12-19T23:50:35.401910+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/19 23:50",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "BTC is up and L1s are down as flows turn messy again",
+      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
+      "url": "https://blockworks.com/news/flows-turn-messy-again",
+      "published": "2026-12-19T23:50:35.402166+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/19 23:50",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "The productivity bull case for almost everything",
+      "description": "And the bear case for bitcoin",
+      "url": "https://blockworks.com/news/productivity-bull-case",
+      "published": "2026-12-19T23:50:35.402250+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/19 23:50",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Bitcoin’s 10 Biggest Headwinds and Tailwinds Heading Into 2027",
+      "description": "Bitcoin faces 10 major risks and 10 potential catalysts in 2027, as prediction markets weigh the odds of its next major price move.",
+      "url": "https://news.bitcoin.com/featured/bitcoins-10-biggest-headwinds-and-tailwinds-heading-into-2027/",
+      "published": "2026-12-19T22:30:00+00:00",
+      "source": "Bitcoin.com",
+      "score": 24.12,
+      "published_fa": "2026/12/19 22:30",
       "bias": "neutral",
       "kind": "news"
     },
@@ -29,7 +84,7 @@
       "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
       "published": "2026-12-19T16:00:11+00:00",
       "source": "Bitcoin Magazine",
-      "score": 27.56,
+      "score": 23.58,
       "published_fa": "2026/12/19 16:00",
       "bias": "neutral",
       "kind": "news"
@@ -40,52 +95,8 @@
       "url": "https://news.bitcoin.com/price-predictions/mcglone-doubles-down-on-10k-bitcoin-crash-call-for-2027/",
       "published": "2026-12-19T18:57:55+00:00",
       "source": "Bitcoin.com",
-      "score": 27.22,
+      "score": 23.23,
       "published_fa": "2026/12/19 18:57",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Yield Basis is making native BTC yield a reality",
-      "description": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
-      "url": "https://blockworks.com/news/yield-basis-native-btc-yield",
-      "published": "2026-12-19T20:13:22.066964+00:00",
-      "source": "Blockworks",
-      "score": 27.2,
-      "published_fa": "2026/12/19 20:13",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
-      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
-      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
-      "published": "2026-12-19T20:13:22.066901+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/19 20:13",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "BTC is up and L1s are down as flows turn messy again",
-      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
-      "url": "https://blockworks.com/news/flows-turn-messy-again",
-      "published": "2026-12-19T20:13:22.067241+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/19 20:13",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "The productivity bull case for almost everything",
-      "description": "And the bear case for bitcoin",
-      "url": "https://blockworks.com/news/productivity-bull-case",
-      "published": "2026-12-19T20:13:22.067358+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/19 20:13",
       "bias": "neutral",
       "kind": "news"
     },
@@ -95,19 +106,8 @@
       "url": "https://news.bitcoin.com/crypto-news/cobra-sparks-debate-over-fate-of-satoshis-1-1m-bitcoin/",
       "published": "2026-12-19T15:30:00+00:00",
       "source": "Bitcoin.com",
-      "score": 25.4,
+      "score": 21.42,
       "published_fa": "2026/12/19 15:30",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
-      "description": "▶ Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland. This post America’s Energy Bottleneck is Forcing a Race for the Arctic first appeared on Bitcoin Magazine and is written by Patrick Green .",
-      "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
-      "published": "2026-12-19T18:30:04+00:00",
-      "source": "Bitcoin Magazine",
-      "score": 25.31,
-      "published_fa": "2026/12/19 18:30",
       "bias": "neutral",
       "kind": "news"
     }
