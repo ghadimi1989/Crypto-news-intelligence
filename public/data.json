@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-19T00:26:24.951836+00:00",
+  "updated_at": "2026-12-19T06:07:01.942607+00:00",
   "items": [
     {
       "title": "The Strategy playbook looks different in 2026",
       "description": "The treasury company now holds 673,783 BTC, but flow is more likely to be episodic in this year’s financial climate",
       "url": "https://blockworks.com/news/strategy-playbook-2026",
-      "published": "2026-12-19T00:26:24.228131+00:00",
+      "published": "2026-12-19T06:07:01.334300+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2026/12/19 00:26",
+      "published_fa": "2026/12/19 06:07",
       "bias": "neutral",
       "kind": "news"
     },
@@ -16,10 +16,21 @@
       "title": "ETFs flash a bid, HumidiFi tokenizes",
       "description": "BTC leads a broad crypto bid as ETFs post their strongest inflow in weeks",
       "url": "https://blockworks.com/news/etfs-flash-humidifi-tokenizes",
-      "published": "2026-12-19T00:26:24.228376+00:00",
+      "published": "2026-12-19T06:07:01.334702+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2026/12/19 00:26",
+      "published_fa": "2026/12/19 06:07",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+      "description": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+      "published": "2026-12-19T05:30:00+00:00",
+      "source": "The Block",
+      "score": 28.52,
+      "published_fa": "2026/12/19 05:30",
       "bias": "neutral",
       "kind": "news"
     },
@@ -27,10 +38,54 @@
       "title": "Yield Basis is making native BTC yield a reality",
       "description": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
       "url": "https://blockworks.com/news/yield-basis-native-btc-yield",
-      "published": "2026-12-19T00:26:24.228196+00:00",
+      "published": "2026-12-19T06:07:01.334408+00:00",
       "source": "Blockworks",
       "score": 27.2,
-      "published_fa": "2026/12/19 00:26",
+      "published_fa": "2026/12/19 06:07",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
+      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
+      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
+      "published": "2026-12-19T06:07:01.334355+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/19 06:07",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "BTC is up and L1s are down as flows turn messy again",
+      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
+      "url": "https://blockworks.com/news/flows-turn-messy-again",
+      "published": "2026-12-19T06:07:01.334644+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/19 06:07",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "The productivity bull case for almost everything",
+      "description": "And the bear case for bitcoin",
+      "url": "https://blockworks.com/news/productivity-bull-case",
+      "published": "2026-12-19T06:07:01.334743+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/19 06:07",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Dormant Bitcoin Whale Movements Exceed $343 Million in Roughly 45 Hours",
+      "description": "Dormant bitcoin addresses move $343.63 million in 45 hours, with 95.6% originating from wallets named in the Noah Doe lawsuit.",
+      "url": "https://news.bitcoin.com/featured/dormant-bitcoin-movements-exceed-343-million-in-roughly-45-hours/",
+      "published": "2026-12-19T02:00:00+00:00",
+      "source": "Bitcoin.com",
+      "score": 24.07,
+      "published_fa": "2026/12/19 02:00",
       "bias": "neutral",
       "kind": "news"
     },
@@ -40,7 +95,7 @@
       "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "2026-12-18T21:09:22+00:00",
       "source": "Cointelegraph",
-      "score": 26.59,
+      "score": 20.34,
       "published_fa": "2026/12/18 21:09",
       "bias": "neutral",
       "kind": "news"
@@ -51,63 +106,8 @@
       "url": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
       "published": "2026-12-18T19:16:12+00:00",
       "source": "Bitcoin Magazine",
-      "score": 26.51,
+      "score": 20.27,
       "published_fa": "2026/12/18 19:16",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-18T21:58:56+00:00",
-      "source": "Cointelegraph",
-      "score": 26.0,
-      "published_fa": "2026/12/18 21:58",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
-      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
-      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
-      "published": "2026-12-19T00:26:24.228164+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/19 00:26",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "BTC is up and L1s are down as flows turn messy again",
-      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
-      "url": "https://blockworks.com/news/flows-turn-messy-again",
-      "published": "2026-12-19T00:26:24.228341+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/19 00:26",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "The productivity bull case for almost everything",
-      "description": "And the bear case for bitcoin",
-      "url": "https://blockworks.com/news/productivity-bull-case",
-      "published": "2026-12-19T00:26:24.228401+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/19 00:26",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-      "description": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
-      "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-      "published": "2026-12-18T19:36:02+00:00",
-      "source": "Decrypt",
-      "score": 24.08,
-      "published_fa": "2026/12/18 19:36",
       "bias": "neutral",
       "kind": "news"
     }
