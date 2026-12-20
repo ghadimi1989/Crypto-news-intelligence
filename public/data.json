@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-20T19:59:29.545043+00:00",
+  "updated_at": "2026-12-20T23:26:30.925783+00:00",
   "items": [
     {
       "title": "The Strategy playbook looks different in 2026",
       "description": "The treasury company now holds 673,783 BTC, but flow is more likely to be episodic in this year’s financial climate",
       "url": "https://blockworks.com/news/strategy-playbook-2026",
-      "published": "2026-12-20T19:59:28.958822+00:00",
+      "published": "2026-12-20T23:26:30.472184+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2026/12/20 19:59",
+      "published_fa": "2026/12/20 23:26",
       "bias": "neutral",
       "kind": "news"
     },
@@ -16,10 +16,10 @@
       "title": "ETFs flash a bid, HumidiFi tokenizes",
       "description": "BTC leads a broad crypto bid as ETFs post their strongest inflow in weeks",
       "url": "https://blockworks.com/news/etfs-flash-humidifi-tokenizes",
-      "published": "2026-12-20T19:59:28.959159+00:00",
+      "published": "2026-12-20T23:26:30.472639+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2026/12/20 19:59",
+      "published_fa": "2026/12/20 23:26",
       "bias": "neutral",
       "kind": "news"
     },
@@ -27,10 +27,43 @@
       "title": "Yield Basis is making native BTC yield a reality",
       "description": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
       "url": "https://blockworks.com/news/yield-basis-native-btc-yield",
-      "published": "2026-12-20T19:59:28.958911+00:00",
+      "published": "2026-12-20T23:26:30.472308+00:00",
       "source": "Blockworks",
       "score": 27.2,
-      "published_fa": "2026/12/20 19:59",
+      "published_fa": "2026/12/20 23:26",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
+      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
+      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
+      "published": "2026-12-20T23:26:30.472246+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/20 23:26",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "BTC is up and L1s are down as flows turn messy again",
+      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
+      "url": "https://blockworks.com/news/flows-turn-messy-again",
+      "published": "2026-12-20T23:26:30.472575+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/20 23:26",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "The productivity bull case for almost everything",
+      "description": "And the bear case for bitcoin",
+      "url": "https://blockworks.com/news/productivity-bull-case",
+      "published": "2026-12-20T23:26:30.472685+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/20 23:26",
       "bias": "neutral",
       "kind": "news"
     },
@@ -40,8 +73,19 @@
       "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
       "published": "2026-12-20T18:12:08+00:00",
       "source": "The Block",
-      "score": 26.73,
+      "score": 22.94,
       "published_fa": "2026/12/20 18:12",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Michael Saylor Warns a ‘Panicked’ Post-Quantum Upgrade Could Endanger Bitcoin",
+      "description": "Michael Saylor defends Bitcoin’s cryptography, citing 21,954 uncracked public keys, a $50 billion bounty and the risks of rushed quantum upgrades.",
+      "url": "https://news.bitcoin.com/featured/michael-saylor-warns-a-panicked-post-quantum-upgrade-could-endanger-bitcoin/",
+      "published": "2026-12-20T21:00:00+00:00",
+      "source": "Bitcoin.com",
+      "score": 22.91,
+      "published_fa": "2026/12/20 21:00",
       "bias": "neutral",
       "kind": "news"
     },
@@ -51,41 +95,8 @@
       "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "2026-12-20T19:00:00+00:00",
       "source": "Cointelegraph",
-      "score": 26.11,
+      "score": 22.31,
       "published_fa": "2026/12/20 19:00",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
-      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
-      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
-      "published": "2026-12-20T19:59:28.958867+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/20 19:59",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "BTC is up and L1s are down as flows turn messy again",
-      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
-      "url": "https://blockworks.com/news/flows-turn-messy-again",
-      "published": "2026-12-20T19:59:28.959110+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/20 19:59",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "The productivity bull case for almost everything",
-      "description": "And the bear case for bitcoin",
-      "url": "https://blockworks.com/news/productivity-bull-case",
-      "published": "2026-12-20T19:59:28.959194+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/20 19:59",
       "bias": "neutral",
       "kind": "news"
     },
@@ -95,19 +106,8 @@
       "url": "https://news.bitcoin.com/featured/the-anatomy-of-bitcoins-2026-bear-market-and-the-road-to-2027/",
       "published": "2026-12-20T19:00:00+00:00",
       "source": "Bitcoin.com",
-      "score": 24.51,
+      "score": 20.71,
       "published_fa": "2026/12/20 19:00",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Michael Saylor Hints at Strategy’s 8th Straight Bitcoin Buy Before Christmas",
-      "description": "Michael Saylor teased another Strategy bitcoin purchase before Christmas after the company disclosed two consecutive buys of 500 BTC. Strategy paid $47,590 per coin in the latest purchase, down from $48,270 a week earlier.",
-      "url": "https://news.bitcoin.com/featured/michael-saylor-hints-at-another-strategy-bitcoin-buy-before-christmas/",
-      "published": "2026-12-20T14:30:00+00:00",
-      "source": "Bitcoin.com",
-      "score": 24.06,
-      "published_fa": "2026/12/20 14:30",
       "bias": "neutral",
       "kind": "news"
     }
