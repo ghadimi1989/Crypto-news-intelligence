@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-23T00:24:51.395753+00:00",
+  "updated_at": "2026-12-23T07:10:18.194596+00:00",
   "items": [
     {
       "title": "The Strategy playbook looks different in 2026",
       "description": "The treasury company now holds 673,783 BTC, but flow is more likely to be episodic in this year’s financial climate",
       "url": "https://blockworks.com/news/strategy-playbook-2026",
-      "published": "2026-12-23T00:24:50.787266+00:00",
+      "published": "2026-12-23T07:10:16.510238+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2026/12/23 00:24",
+      "published_fa": "2026/12/23 07:10",
       "bias": "neutral",
       "kind": "news"
     },
@@ -16,10 +16,76 @@
       "title": "ETFs flash a bid, HumidiFi tokenizes",
       "description": "BTC leads a broad crypto bid as ETFs post their strongest inflow in weeks",
       "url": "https://blockworks.com/news/etfs-flash-humidifi-tokenizes",
-      "published": "2026-12-23T00:24:50.787688+00:00",
+      "published": "2026-12-23T07:10:16.510541+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2026/12/23 00:24",
+      "published_fa": "2026/12/23 07:10",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T05:57:22+00:00",
+      "source": "Cointelegraph",
+      "score": 27.36,
+      "published_fa": "2026/12/23 05:57",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Yield Basis is making native BTC yield a reality",
+      "description": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
+      "url": "https://blockworks.com/news/yield-basis-native-btc-yield",
+      "published": "2026-12-23T07:10:16.510318+00:00",
+      "source": "Blockworks",
+      "score": 27.2,
+      "published_fa": "2026/12/23 07:10",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
+      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
+      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
+      "published": "2026-12-23T07:10:16.510278+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/23 07:10",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "BTC is up and L1s are down as flows turn messy again",
+      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
+      "url": "https://blockworks.com/news/flows-turn-messy-again",
+      "published": "2026-12-23T07:10:16.510497+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/23 07:10",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "The productivity bull case for almost everything",
+      "description": "And the bear case for bitcoin",
+      "url": "https://blockworks.com/news/productivity-bull-case",
+      "published": "2026-12-23T07:10:16.510573+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/23 07:10",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+      "description": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+      "published": "2026-12-23T06:00:00+00:00",
+      "source": "The Block",
+      "score": 24.41,
+      "published_fa": "2026/12/23 06:00",
       "bias": "neutral",
       "kind": "news"
     },
@@ -29,7 +95,7 @@
       "url": "https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap",
       "published": "2026-12-22T21:11:02+00:00",
       "source": "Bitcoin Magazine",
-      "score": 28.65,
+      "score": 21.21,
       "published_fa": "2026/12/22 21:11",
       "bias": "neutral",
       "kind": "news"
@@ -40,74 +106,8 @@
       "url": "https://news.bitcoin.com/market-updates/anthropics-claude-ignites-bitcoin-and-zcash-rally-with-quantum-research/",
       "published": "2026-12-22T22:30:13+00:00",
       "source": "Bitcoin.com",
-      "score": 28.0,
+      "score": 20.57,
       "published_fa": "2026/12/22 22:30",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand",
-      "description": "▶ Bitcoin Magazine Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand DVJ Macro global macro strategist Dhaval Joshi explains how the hidden cost of AI spending could force the Fed's hand in 2027. This post Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand first appeared on Bitcoin Magazine and is written by Patrick Green .",
-      "url": "https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand",
-      "published": "2026-12-22T21:45:28+00:00",
-      "source": "Bitcoin Magazine",
-      "score": 27.28,
-      "published_fa": "2026/12/22 21:45",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Yield Basis is making native BTC yield a reality",
-      "description": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
-      "url": "https://blockworks.com/news/yield-basis-native-btc-yield",
-      "published": "2026-12-23T00:24:50.787375+00:00",
-      "source": "Blockworks",
-      "score": 27.2,
-      "published_fa": "2026/12/23 00:24",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
-      "description": "▶ Bitcoin Magazine Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon. This post Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon first appeared on Bitcoin Magazine and is written by Patrick Green .",
-      "url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
-      "published": "2026-12-22T22:30:34+00:00",
-      "source": "Bitcoin Magazine",
-      "score": 27.1,
-      "published_fa": "2026/12/22 22:30",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
-      "description": "Bitcoin Magazine Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin Gurevich pleaded guilty to three counts of money laundering tied to 103 WBTC and 300 WETH stolen from the Nomad Bridge, and faces sentencing on March 22, 2027. This post Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-      "url": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
-      "published": "2026-12-22T22:30:00+00:00",
-      "source": "Bitcoin Magazine",
-      "score": 27.09,
-      "published_fa": "2026/12/22 22:30",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-22T22:41:22+00:00",
-      "source": "Cointelegraph",
-      "score": 26.8,
-      "published_fa": "2026/12/22 22:41",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses",
-      "description": "Bitcoin Magazine Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses The bitcoin price climbed from $45,502.09 at 3:24 p.m. ET to over $48,000 at 5:00 p.m. ET, as traders tied the rally to Anthropic’s Claude-written cryptography notes. This post Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
-      "published": "2026-12-22T22:11:15+00:00",
-      "source": "Bitcoin Magazine",
-      "score": 26.75,
-      "published_fa": "2026/12/22 22:11",
       "bias": "neutral",
       "kind": "news"
     }
