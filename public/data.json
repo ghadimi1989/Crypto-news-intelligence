@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-24T22:47:08.170028+00:00",
+  "updated_at": "2026-12-25T03:01:21.452968+00:00",
   "items": [
     {
       "title": "The Strategy playbook looks different in 2026",
       "description": "The treasury company now holds 673,783 BTC, but flow is more likely to be episodic in this year’s financial climate",
       "url": "https://blockworks.com/news/strategy-playbook-2026",
-      "published": "2026-12-24T22:47:07.645795+00:00",
+      "published": "2026-12-25T03:01:20.954742+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2026/12/24 22:47",
+      "published_fa": "2026/12/25 03:01",
       "bias": "neutral",
       "kind": "news"
     },
@@ -16,10 +16,10 @@
       "title": "ETFs flash a bid, HumidiFi tokenizes",
       "description": "BTC leads a broad crypto bid as ETFs post their strongest inflow in weeks",
       "url": "https://blockworks.com/news/etfs-flash-humidifi-tokenizes",
-      "published": "2026-12-24T22:47:07.646118+00:00",
+      "published": "2026-12-25T03:01:20.955345+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2026/12/24 22:47",
+      "published_fa": "2026/12/25 03:01",
       "bias": "neutral",
       "kind": "news"
     },
@@ -27,10 +27,65 @@
       "title": "Yield Basis is making native BTC yield a reality",
       "description": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
       "url": "https://blockworks.com/news/yield-basis-native-btc-yield",
-      "published": "2026-12-24T22:47:07.645877+00:00",
+      "published": "2026-12-25T03:01:20.954894+00:00",
       "source": "Blockworks",
       "score": 27.2,
-      "published_fa": "2026/12/24 22:47",
+      "published_fa": "2026/12/25 03:01",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
+      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
+      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
+      "published": "2026-12-25T03:01:20.954820+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/25 03:01",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "BTC is up and L1s are down as flows turn messy again",
+      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
+      "url": "https://blockworks.com/news/flows-turn-messy-again",
+      "published": "2026-12-25T03:01:20.955265+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/25 03:01",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "The productivity bull case for almost everything",
+      "description": "And the bear case for bitcoin",
+      "url": "https://blockworks.com/news/productivity-bull-case",
+      "published": "2026-12-25T03:01:20.955409+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/25 03:01",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "70,725 Dormant Bitcoin Worth $3.3B Move in 12 Months as December Steals the Show",
+      "description": "Dormant bitcoin worth $3.32 billion moved over 12 months, with December 2026 accounting for nearly half of the recorded BTC volume.",
+      "url": "https://news.bitcoin.com/featured/70-725-dormant-bitcoin-worth-3-3b-move-in-12-months-as-december-steals-the-show/",
+      "published": "2026-12-25T01:30:00+00:00",
+      "source": "Bitcoin.com",
+      "score": 25.43,
+      "published_fa": "2026/12/25 01:30",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Crypto Stocks in 2026: The Year the Typical Crypto Stock Lost 59%",
+      "description": "Digital asset stocks suffered a brutal 2026 as 93% of tracked companies posted losses, treasury premiums evaporated, and bitcoin miners pivoted toward AI.",
+      "url": "https://news.bitcoin.com/featured/crypto-stocks-2026-year-typical-crypto-stock-lost-59-percent/",
+      "published": "2026-12-24T23:00:00+00:00",
+      "source": "Bitcoin.com",
+      "score": 22.68,
+      "published_fa": "2026/12/24 23:00",
       "bias": "neutral",
       "kind": "news"
     },
@@ -40,41 +95,8 @@
       "url": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
       "published": "2026-12-24T17:30:07+00:00",
       "source": "Bitcoin Magazine",
-      "score": 26.39,
+      "score": 21.73,
       "published_fa": "2026/12/24 17:30",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
-      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
-      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
-      "published": "2026-12-24T22:47:07.645837+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/24 22:47",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "BTC is up and L1s are down as flows turn messy again",
-      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
-      "url": "https://blockworks.com/news/flows-turn-messy-again",
-      "published": "2026-12-24T22:47:07.646074+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/24 22:47",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "The productivity bull case for almost everything",
-      "description": "And the bear case for bitcoin",
-      "url": "https://blockworks.com/news/productivity-bull-case",
-      "published": "2026-12-24T22:47:07.646149+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/24 22:47",
       "bias": "neutral",
       "kind": "news"
     },
@@ -84,30 +106,8 @@
       "url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
       "published": "2026-12-24T19:30:24+00:00",
       "source": "Bitcoin Magazine",
-      "score": 25.59,
+      "score": 20.93,
       "published_fa": "2026/12/24 19:30",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "description": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-24T16:26:00+00:00",
-      "source": "Cointelegraph",
-      "score": 23.21,
-      "published_fa": "2026/12/24 16:26",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Bitcoin vs Gold vs the S&P 500: Which Investment Won in 2026?",
-      "description": "The S&P 500 outperformed gold and bitcoin in 2026, gaining 6.9% through Dec. 22 as rising rates and quantum fears battered alternative assets.",
-      "url": "https://news.bitcoin.com/featured/bitcoin-vs-gold-vs-sp-500-which-investment-won-2026/",
-      "published": "2026-12-24T17:00:00+00:00",
-      "source": "Bitcoin.com",
-      "score": 22.24,
-      "published_fa": "2026/12/24 17:00",
       "bias": "neutral",
       "kind": "news"
     }
