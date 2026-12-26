@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-26T09:46:31.087782+00:00",
+  "updated_at": "2026-12-26T16:17:30.265522+00:00",
   "items": [
     {
       "title": "The Strategy playbook looks different in 2026",
       "description": "The treasury company now holds 673,783 BTC, but flow is more likely to be episodic in this year’s financial climate",
       "url": "https://blockworks.com/news/strategy-playbook-2026",
-      "published": "2026-12-26T09:46:30.512754+00:00",
+      "published": "2026-12-26T16:17:29.542699+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2026/12/26 09:46",
+      "published_fa": "2026/12/26 16:17",
       "bias": "neutral",
       "kind": "news"
     },
@@ -16,10 +16,76 @@
       "title": "ETFs flash a bid, HumidiFi tokenizes",
       "description": "BTC leads a broad crypto bid as ETFs post their strongest inflow in weeks",
       "url": "https://blockworks.com/news/etfs-flash-humidifi-tokenizes",
-      "published": "2026-12-26T09:46:30.513180+00:00",
+      "published": "2026-12-26T16:17:29.543069+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2026/12/26 09:46",
+      "published_fa": "2026/12/26 16:17",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Yield Basis is making native BTC yield a reality",
+      "description": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
+      "url": "https://blockworks.com/news/yield-basis-native-btc-yield",
+      "published": "2026-12-26T16:17:29.542797+00:00",
+      "source": "Blockworks",
+      "score": 27.2,
+      "published_fa": "2026/12/26 16:17",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
+      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
+      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
+      "published": "2026-12-26T16:17:29.542749+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/26 16:17",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "BTC is up and L1s are down as flows turn messy again",
+      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
+      "url": "https://blockworks.com/news/flows-turn-messy-again",
+      "published": "2026-12-26T16:17:29.543017+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/26 16:17",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "The productivity bull case for almost everything",
+      "description": "And the bear case for bitcoin",
+      "url": "https://blockworks.com/news/productivity-bull-case",
+      "published": "2026-12-26T16:17:29.543107+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2026/12/26 16:17",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Bitcoin ETFs in 2026: Record Outflows and the First Losing Year",
+      "description": "Spot bitcoin ETFs lost $7.10B in 2026 through Dec. 15 after a record $6.2B November exit. Here are the flows, the winning funds and what the year taught investors.",
+      "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-2026-record-outflows-first-losing-year/",
+      "published": "2026-12-26T11:00:00+00:00",
+      "source": "Bitcoin.com",
+      "score": 22.78,
+      "published_fa": "2026/12/26 11:00",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027",
+      "description": "Bloomberg's Mike McGlone warns of a grim 2027 for commodities and sees Bitcoin below 10x gold.",
+      "url": "https://news.bitcoin.com/price-predictions/mcglone-warns-bitcoin-will-sink-below-10x-gold-in-2027/",
+      "published": "2026-12-26T13:00:00+00:00",
+      "source": "Bitcoin.com",
+      "score": 21.98,
+      "published_fa": "2026/12/26 13:00",
       "bias": "neutral",
       "kind": "news"
     },
@@ -29,52 +95,8 @@
       "url": "https://news.bitcoin.com/featured/strategy-hits-855k-btc-after-14-7b-buying-spree-yet-shares-carry-less-bitcoin/",
       "published": "2026-12-26T07:00:00+00:00",
       "source": "Bitcoin.com",
-      "score": 27.55,
+      "score": 20.38,
       "published_fa": "2026/12/26 07:00",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Yield Basis is making native BTC yield a reality",
-      "description": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
-      "url": "https://blockworks.com/news/yield-basis-native-btc-yield",
-      "published": "2026-12-26T09:46:30.512859+00:00",
-      "source": "Blockworks",
-      "score": 27.2,
-      "published_fa": "2026/12/26 09:46",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
-      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
-      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
-      "published": "2026-12-26T09:46:30.512806+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/26 09:46",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "BTC is up and L1s are down as flows turn messy again",
-      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
-      "url": "https://blockworks.com/news/flows-turn-messy-again",
-      "published": "2026-12-26T09:46:30.513122+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/26 09:46",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "The productivity bull case for almost everything",
-      "description": "And the bear case for bitcoin",
-      "url": "https://blockworks.com/news/productivity-bull-case",
-      "published": "2026-12-26T09:46:30.513221+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2026/12/26 09:46",
       "bias": "neutral",
       "kind": "news"
     },
@@ -86,28 +108,6 @@
       "source": "Bitcoin Magazine",
       "score": 20.2,
       "published_fa": "2026/12/25 14:00",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
-      "description": "▶ Bitcoin Magazine Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin investors after a volatile year. This post Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027 first appeared on Bitcoin Magazine and is written by Patrick Green .",
-      "url": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
-      "published": "2026-12-24T17:30:07+00:00",
-      "source": "Bitcoin Magazine",
-      "score": 20.2,
-      "published_fa": "2026/12/24 17:30",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
-      "description": "▶ Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This post Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF first appeared on Bitcoin Magazine and is written by Patrick Green .",
-      "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
-      "published": "2026-12-23T23:15:20+00:00",
-      "source": "Bitcoin Magazine",
-      "score": 20.2,
-      "published_fa": "2026/12/23 23:15",
       "bias": "neutral",
       "kind": "news"
     }
