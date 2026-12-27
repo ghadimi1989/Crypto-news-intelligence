@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-27T00:38:41.023444+00:00",
+  "updated_at": "2026-12-27T07:05:07.935033+00:00",
   "items": [
     {
       "title": "The Strategy playbook looks different in 2026",
       "description": "The treasury company now holds 673,783 BTC, but flow is more likely to be episodic in this year’s financial climate",
       "url": "https://blockworks.com/news/strategy-playbook-2026",
-      "published": "2026-12-27T00:38:40.503634+00:00",
+      "published": "2026-12-27T07:05:07.539545+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2026/12/27 00:38",
+      "published_fa": "2026/12/27 07:05",
       "bias": "neutral",
       "kind": "news"
     },
@@ -16,10 +16,10 @@
       "title": "ETFs flash a bid, HumidiFi tokenizes",
       "description": "BTC leads a broad crypto bid as ETFs post their strongest inflow in weeks",
       "url": "https://blockworks.com/news/etfs-flash-humidifi-tokenizes",
-      "published": "2026-12-27T00:38:40.504083+00:00",
+      "published": "2026-12-27T07:05:07.539884+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2026/12/27 00:38",
+      "published_fa": "2026/12/27 07:05",
       "bias": "neutral",
       "kind": "news"
     },
@@ -27,10 +27,10 @@
       "title": "Yield Basis is making native BTC yield a reality",
       "description": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
       "url": "https://blockworks.com/news/yield-basis-native-btc-yield",
-      "published": "2026-12-27T00:38:40.503743+00:00",
+      "published": "2026-12-27T07:05:07.539633+00:00",
       "source": "Blockworks",
       "score": 27.2,
-      "published_fa": "2026/12/27 00:38",
+      "published_fa": "2026/12/27 07:05",
       "bias": "neutral",
       "kind": "news"
     },
@@ -38,10 +38,10 @@
       "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
       "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
       "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
-      "published": "2026-12-27T00:38:40.503688+00:00",
+      "published": "2026-12-27T07:05:07.539590+00:00",
       "source": "Blockworks",
       "score": 25.7,
-      "published_fa": "2026/12/27 00:38",
+      "published_fa": "2026/12/27 07:05",
       "bias": "neutral",
       "kind": "news"
     },
@@ -49,10 +49,10 @@
       "title": "BTC is up and L1s are down as flows turn messy again",
       "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
       "url": "https://blockworks.com/news/flows-turn-messy-again",
-      "published": "2026-12-27T00:38:40.504023+00:00",
+      "published": "2026-12-27T07:05:07.539836+00:00",
       "source": "Blockworks",
       "score": 25.7,
-      "published_fa": "2026/12/27 00:38",
+      "published_fa": "2026/12/27 07:05",
       "bias": "neutral",
       "kind": "news"
     },
@@ -60,32 +60,10 @@
       "title": "The productivity bull case for almost everything",
       "description": "And the bear case for bitcoin",
       "url": "https://blockworks.com/news/productivity-bull-case",
-      "published": "2026-12-27T00:38:40.504124+00:00",
+      "published": "2026-12-27T07:05:07.539919+00:00",
       "source": "Blockworks",
       "score": 25.7,
-      "published_fa": "2026/12/27 00:38",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026",
-      "description": "From Samson Mow's $1.33 million forecast to Mike McGlone's $10,000 crash warning, bitcoin's brutal 2026 humbled prominent bulls and bears alike.",
-      "url": "https://news.bitcoin.com/price-predictions/from-10k-1-33-million-wildest-bitcoin-price-predictions-2026/",
-      "published": "2026-12-26T23:00:00+00:00",
-      "source": "Bitcoin.com",
-      "score": 23.79,
-      "published_fa": "2026/12/26 23:00",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Deal of the Year 2026: Mastercard’s $1.8B BVNK Acquisition Takes the Crown",
-      "description": "From European banking to blockchain-based securities and stablecoin payments, five standout deals earned nominations for Bitcoin.com News’ 2026 Deal of the Year.",
-      "url": "https://news.bitcoin.com/finance/deal-of-the-year-2026-mastercard-1-8b-bvnk-acquisition-takes-crown/",
-      "published": "2026-12-26T19:00:00+00:00",
-      "source": "Bitcoin.com",
-      "score": 20.89,
-      "published_fa": "2026/12/26 19:00",
+      "published_fa": "2026/12/27 07:05",
       "bias": "neutral",
       "kind": "news"
     },
@@ -108,6 +86,28 @@
       "source": "Bitcoin Magazine",
       "score": 20.2,
       "published_fa": "2026/12/24 17:30",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "description": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
+      "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+      "published": "2026-12-25T19:01:02+00:00",
+      "source": "The Block",
+      "score": 19.7,
+      "published_fa": "2026/12/25 19:01",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Strategy Hits 855K BTC After $14.7B Buying Spree, Yet Shares Carry Less Bitcoin",
+      "description": "Strategy's latest filing puts its bitcoin holdings at 855,000 after about $14.7 billion in purchases this year. Preferred stock sales funded most of its biggest bitcoin buy before the company spent billions repurchasing those shares.",
+      "url": "https://news.bitcoin.com/featured/strategy-hits-855k-btc-after-14-7b-buying-spree-yet-shares-carry-less-bitcoin/",
+      "published": "2026-12-26T07:00:00+00:00",
+      "source": "Bitcoin.com",
+      "score": 18.6,
+      "published_fa": "2026/12/26 07:00",
       "bias": "neutral",
       "kind": "news"
     }
