@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-02T03:22:38.833482+00:00",
+  "updated_at": "2027-01-02T11:21:42.499628+00:00",
   "items": [
     {
       "title": "The Strategy playbook looks different in 2026",
       "description": "The treasury company now holds 673,783 BTC, but flow is more likely to be episodic in this year’s financial climate",
       "url": "https://blockworks.com/news/strategy-playbook-2026",
-      "published": "2027-01-02T03:22:38.282558+00:00",
+      "published": "2027-01-02T11:21:41.984945+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2027/01/02 03:22",
+      "published_fa": "2027/01/02 11:21",
       "bias": "neutral",
       "kind": "news"
     },
@@ -16,21 +16,10 @@
       "title": "ETFs flash a bid, HumidiFi tokenizes",
       "description": "BTC leads a broad crypto bid as ETFs post their strongest inflow in weeks",
       "url": "https://blockworks.com/news/etfs-flash-humidifi-tokenizes",
-      "published": "2027-01-02T03:22:38.282955+00:00",
+      "published": "2027-01-02T11:21:41.985299+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2027/01/02 03:22",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
-      "description": "Bitcoin Magazine Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran The bitcoin price fell below $47,000 on New Year’s Day after the U.S. and Israel launched new strikes on Iran and Tehran fired missiles toward Israel. This post Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
-      "published": "2027-01-02T01:56:51+00:00",
-      "source": "Bitcoin Magazine",
-      "score": 27.63,
-      "published_fa": "2027/01/02 01:56",
+      "published_fa": "2027/01/02 11:21",
       "bias": "neutral",
       "kind": "news"
     },
@@ -38,10 +27,21 @@
       "title": "Yield Basis is making native BTC yield a reality",
       "description": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
       "url": "https://blockworks.com/news/yield-basis-native-btc-yield",
-      "published": "2027-01-02T03:22:38.282661+00:00",
+      "published": "2027-01-02T11:21:41.985040+00:00",
       "source": "Blockworks",
       "score": 27.2,
-      "published_fa": "2027/01/02 03:22",
+      "published_fa": "2027/01/02 11:21",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Researcher Links Satoshi’s First Bitcoin to 5-GPU Nvidia Rig",
+      "description": "Timo Hanke links Satoshi's Bitcoin mining to five Nvidia 9600 GT GPUs, countering PS3 rumors.",
+      "url": "https://news.bitcoin.com/featured/researcher-links-satoshis-first-bitcoin-to-5-gpu-nvidia-rig/",
+      "published": "2027-01-02T08:00:00+00:00",
+      "source": "Bitcoin.com",
+      "score": 26.9,
+      "published_fa": "2027/01/02 08:00",
       "bias": "neutral",
       "kind": "news"
     },
@@ -49,10 +49,10 @@
       "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
       "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
       "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
-      "published": "2027-01-02T03:22:38.282610+00:00",
+      "published": "2027-01-02T11:21:41.984993+00:00",
       "source": "Blockworks",
       "score": 25.7,
-      "published_fa": "2027/01/02 03:22",
+      "published_fa": "2027/01/02 11:21",
       "bias": "neutral",
       "kind": "news"
     },
@@ -60,10 +60,10 @@
       "title": "BTC is up and L1s are down as flows turn messy again",
       "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
       "url": "https://blockworks.com/news/flows-turn-messy-again",
-      "published": "2027-01-02T03:22:38.282899+00:00",
+      "published": "2027-01-02T11:21:41.985248+00:00",
       "source": "Blockworks",
       "score": 25.7,
-      "published_fa": "2027/01/02 03:22",
+      "published_fa": "2027/01/02 11:21",
       "bias": "neutral",
       "kind": "news"
     },
@@ -71,21 +71,10 @@
       "title": "The productivity bull case for almost everything",
       "description": "And the bear case for bitcoin",
       "url": "https://blockworks.com/news/productivity-bull-case",
-      "published": "2027-01-02T03:22:38.282995+00:00",
+      "published": "2027-01-02T11:21:41.985335+00:00",
       "source": "Blockworks",
       "score": 25.7,
-      "published_fa": "2027/01/02 03:22",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
-      "description": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
-      "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
-      "published": "2027-01-01T18:01:03+00:00",
-      "source": "Decrypt",
-      "score": 20.6,
-      "published_fa": "2027/01/01 18:01",
+      "published_fa": "2027/01/02 11:21",
       "bias": "neutral",
       "kind": "news"
     },
@@ -108,6 +97,17 @@
       "source": "Bitcoin Magazine",
       "score": 20.2,
       "published_fa": "2026/12/30 22:36",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+      "description": "Bitcoin Magazine Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade Waystone and the rival Hashstone proposal now share the same basic approach to a new bitcoin output type after the Waystone team agreed to allow standalone secp256k1, though the post-quantum upgrade remains a set of draft BIPs with no activation details. This post Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+      "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+      "published": "2026-12-30T22:34:33+00:00",
+      "source": "Bitcoin Magazine",
+      "score": 20.2,
+      "published_fa": "2026/12/30 22:34",
       "bias": "neutral",
       "kind": "news"
     }
