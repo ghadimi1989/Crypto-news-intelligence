@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01T22:41:11.742935+00:00",
+  "updated_at": "2027-01-02T03:22:38.833482+00:00",
   "items": [
     {
       "title": "The Strategy playbook looks different in 2026",
       "description": "The treasury company now holds 673,783 BTC, but flow is more likely to be episodic in this year’s financial climate",
       "url": "https://blockworks.com/news/strategy-playbook-2026",
-      "published": "2027-01-01T22:41:11.302450+00:00",
+      "published": "2027-01-02T03:22:38.282558+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2027/01/01 22:41",
+      "published_fa": "2027/01/02 03:22",
       "bias": "neutral",
       "kind": "news"
     },
@@ -16,10 +16,21 @@
       "title": "ETFs flash a bid, HumidiFi tokenizes",
       "description": "BTC leads a broad crypto bid as ETFs post their strongest inflow in weeks",
       "url": "https://blockworks.com/news/etfs-flash-humidifi-tokenizes",
-      "published": "2027-01-01T22:41:11.302766+00:00",
+      "published": "2027-01-02T03:22:38.282955+00:00",
       "source": "Blockworks",
       "score": 28.7,
-      "published_fa": "2027/01/01 22:41",
+      "published_fa": "2027/01/02 03:22",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+      "description": "Bitcoin Magazine Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran The bitcoin price fell below $47,000 on New Year’s Day after the U.S. and Israel launched new strikes on Iran and Tehran fired missiles toward Israel. This post Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+      "published": "2027-01-02T01:56:51+00:00",
+      "source": "Bitcoin Magazine",
+      "score": 27.63,
+      "published_fa": "2027/01/02 01:56",
       "bias": "neutral",
       "kind": "news"
     },
@@ -27,10 +38,43 @@
       "title": "Yield Basis is making native BTC yield a reality",
       "description": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
       "url": "https://blockworks.com/news/yield-basis-native-btc-yield",
-      "published": "2027-01-01T22:41:11.302536+00:00",
+      "published": "2027-01-02T03:22:38.282661+00:00",
       "source": "Blockworks",
       "score": 27.2,
-      "published_fa": "2027/01/01 22:41",
+      "published_fa": "2027/01/02 03:22",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
+      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
+      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
+      "published": "2027-01-02T03:22:38.282610+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2027/01/02 03:22",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "BTC is up and L1s are down as flows turn messy again",
+      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
+      "url": "https://blockworks.com/news/flows-turn-messy-again",
+      "published": "2027-01-02T03:22:38.282899+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2027/01/02 03:22",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "The productivity bull case for almost everything",
+      "description": "And the bear case for bitcoin",
+      "url": "https://blockworks.com/news/productivity-bull-case",
+      "published": "2027-01-02T03:22:38.282995+00:00",
+      "source": "Blockworks",
+      "score": 25.7,
+      "published_fa": "2027/01/02 03:22",
       "bias": "neutral",
       "kind": "news"
     },
@@ -40,63 +84,8 @@
       "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
       "published": "2027-01-01T18:01:03+00:00",
       "source": "Decrypt",
-      "score": 25.76,
+      "score": 20.6,
       "published_fa": "2027/01/01 18:01",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "DePIN and crypto gaming led a surprising end-of-year rebound",
-      "description": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
-      "url": "https://blockworks.com/news/depin-gaming-surprising-rebound",
-      "published": "2027-01-01T22:41:11.302490+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2027/01/01 22:41",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "BTC is up and L1s are down as flows turn messy again",
-      "description": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
-      "url": "https://blockworks.com/news/flows-turn-messy-again",
-      "published": "2027-01-01T22:41:11.302721+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2027/01/01 22:41",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "The productivity bull case for almost everything",
-      "description": "And the bear case for bitcoin",
-      "url": "https://blockworks.com/news/productivity-bull-case",
-      "published": "2027-01-01T22:41:11.302797+00:00",
-      "source": "Blockworks",
-      "score": 25.7,
-      "published_fa": "2027/01/01 22:41",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
-      "description": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
-      "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2027-01-01T16:14:13+00:00",
-      "source": "Cointelegraph",
-      "score": 23.11,
-      "published_fa": "2027/01/01 16:14",
-      "bias": "neutral",
-      "kind": "news"
-    },
-    {
-      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
-      "description": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
-      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2027-01-01T13:33:03+00:00",
-      "source": "Cointelegraph",
-      "score": 21.65,
-      "published_fa": "2027/01/01 13:33",
       "bias": "neutral",
       "kind": "news"
     },
@@ -108,6 +97,17 @@
       "source": "Cointelegraph",
       "score": 20.2,
       "published_fa": "2026/12/30 11:44",
+      "bias": "neutral",
+      "kind": "news"
+    },
+    {
+      "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+      "description": "Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes signaled more rate hikes and crypto stocks closed lower. This post Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+      "published": "2026-12-30T22:36:25+00:00",
+      "source": "Bitcoin Magazine",
+      "score": 20.2,
+      "published_fa": "2026/12/30 22:36",
       "bias": "neutral",
       "kind": "news"
     }
